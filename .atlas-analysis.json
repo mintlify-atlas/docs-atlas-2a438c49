@@ -1,0 +1,83 @@
+{
+  "projectType": "saas",
+  "projectName": "Argentista",
+  "projectDescription": "A real-time Argentine economic data web app that tracks inflation indices, dollar exchange rates, and provides interactive calculators and charts for financial decision-making.",
+  "theme": "almond",
+  "primaryColor": "#c3892f",
+  "lightColor": "#74abdb",
+  "darkColor": "#d6d1d4",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Overview",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart"]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/inflation-tracker",
+              "features/dollar-rates",
+              "features/inflation-calculator",
+              "features/currency-converter"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Architecture",
+            "pages": ["development/architecture", "development/tech-stack"]
+          },
+          {
+            "group": "Components",
+            "pages": [
+              "development/components/inflation-chart",
+              "development/components/inflation-graph",
+              "development/components/dollar-prices",
+              "development/components/dollar-history-chart",
+              "development/components/inflation-calculator",
+              "development/components/currency-converter"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": ["development/contributing", "development/testing"]
+          }
+        ]
+      },
+      {
+        "tab": "Data & APIs",
+        "groups": [
+          {
+            "group": "External APIs",
+            "pages": ["api/argentina-datos", "api/dolar-api"]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Real-time inflation indices from ArgentinaDatos API",
+    "Multiple dollar exchange rate types (Oficial, Blue, Bolsa, Contado con Liqui, Mayorista, Cripto, Tarjeta)",
+    "Interactive inflation calculator with date range selection",
+    "Currency converter (ARS to USD and USD to ARS)",
+    "Historical dollar price chart with configurable time ranges (1 week to all history)",
+    "Inflation index table grouped by decade and year",
+    "Interactive line charts with Chart.js",
+    "Responsive design with Tailwind CSS",
+    "Deployed on Vercel with SSR via Astro"
+  ],
+  "publicApiSurface": [
+    "GET https://api.argentinadatos.com/v1/finanzas/indices/inflacion",
+    "GET https://api.argentinadatos.com/v1/cotizaciones/dolares/{casa}",
+    "GET https://dolarapi.com/v1/dolares",
+    "Page /inflacion - Inflation charts and indices",
+    "Page /dolar - Dollar prices and historical chart",
+    "Page / - Home with inflation calculator and currency converter"
+  ]
+}
